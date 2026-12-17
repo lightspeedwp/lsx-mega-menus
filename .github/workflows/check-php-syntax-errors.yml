@@ -15,7 +15,7 @@ jobs:
       with:
         persist-credentials: false
     - name: Checking PHP syntax error
-      uses: overtrue/phplint@9.8
+      uses: overtrue/phplint@8fcb7234d6c9aa0281f02abfa87ee25b070ad24f # 9.8.4
       with:
         path: .
         options: --exclude=*.log

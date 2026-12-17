@@ -33,10 +33,13 @@ class Core {
 	 * @return void
 	 */
 	public function register_blocks() {
+		$asset = require LSX_MEGAMENU_PATH . 'build/index.asset.php';
+
 		wp_enqueue_script(
 			'lsx-mega-menu-block',
 			LSX_MEGAMENU_URL . '/build/index.js',
-			array( 'wp-blocks','wp-element','wp-primitives' )
+			$asset['dependencies'],
+			$asset['version']
 		);
 	}
 
