@@ -1,5 +1,17 @@
 # Change log
 
+## [[2.0.2]](https://github.com/lightspeedwp/lsx-mega-menus/releases/tag/2.0.2) - 2026-12-17
+
+### Security
+- Updated `composer/installers` to 2.4.0 (path traversal advisory GHSA-cq4x-wmwc-7frq).
+
+### Updated
+- Updated npm development dependencies (including `@wordpress/scripts` 37.3.0) to resolve reported vulnerabilities.
+
+### Fixed
+- Fixed the block build by replacing imports of `@wordpress/block-library` internal modules with local helpers.
+- Enqueued the editor script with the dependencies and version from `build/index.asset.php`.
+
 ## [[2.0.1]](https://github.com/lightspeeddevelopment/lsx-mega-menus/releases/tag/2.0.1) - 2023-08-09
 
 ### Security

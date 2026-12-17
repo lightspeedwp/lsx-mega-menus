@@ -1,6 +1,6 @@
 {
   "name": "lsx-mega-menus",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Mega Menus for LSX",
   "main": "gulpfile.js",
   "scripts": {
@@ -24,9 +24,13 @@
   },
   "homepage": "https://github.com/lightspeeddevelopment/lsx-mega-menus",
   "devDependencies": {
-    "@wordpress/block-library": "^12.2.0",
+    "@wordpress/block-library": "12.2.0",
+    "@wordpress/element": "^10.4.1",
+    "@wordpress/escape-html": "^4.4.1",
     "@wordpress/icons": "^21.0.0",
+    "@wordpress/primitives": "^5.4.1",
     "@wordpress/scripts": "^37.2.0",
+    "@wordpress/url": "^5.4.1",
     "postcss": "^8.5.33",
     "postcss-loader": "^8.2.2"
   }
